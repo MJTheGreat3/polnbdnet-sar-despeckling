@@ -4,7 +4,8 @@ h5py
 fsspec
 requests
 aiohttp
-tensorflow
+tensorflow[and-cuda]; sys_platform == "linux"
+tensorflow; sys_platform != "linux"
 keras
 matplotlib
 scikit-image
